@@ -1,0 +1,4 @@
+{
+    "source": "data/raw/raw_order.csv",
+    "destination": "data/cleaned/cleaned_orders.csv"
+}
